@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Belajar_Firebase</string>
+    <string name="nama">Nama Anda</string>
+    <string name="no_hp">No. HP Anda</string>
+    <string name="usia">Usia Anda</string>
+    <string name="kota">Kota Lahir Anda</string>
+    <string name="simpan">Simpan</string>
+    <string name="judul">Input Data ke Firebase</string>
+    <string name="update_data">Update Data Anda</string>
+    <string name="judul_tambah_detilas">Tambah Data Anggota</string>
+    <string name="detil_alamat">Alamat Lengkap</string>
+    <string name="detil_tombol_tambah">Tambah Anggota</string>
+    <string name="anggota_nama">Nama Anggota</string>
+    <string name="item_kode">Kode Pos</string>
+    <string name="anggota_kota">Kota Lahir Anggota</string>
+    <string name="anggota_usia">Usia Anggota</string>
+    <string name="anggota_hp">No. HP Anggota</string>
+    <string name="icon">Icon</string>
+
+</resources>
